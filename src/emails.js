@@ -7,6 +7,13 @@ import { shell, button, signature, p as para, esc, PINK, INK, QUIET, HAIRLINE } 
 
 var WORKBOOK = 'https://jaimiekozyra.com/you-left-yourself-out';
 var DECK     = 'https://jaimiekozyra.com/narrative-loom#get';
+var SOUL_MAP = 'https://jaimiekozyra.com/soul-map';
+
+// The next step, last thing in all three emails. Product pages only.
+var NEXT = [
+  { btn: ['Start with You Left Yourself Out, $27', WORKBOOK] },
+  { btn: ['Or get your Soul Map, $65', SOUL_MAP] }
+];
 
 var BANDS = {
   adjusting: {
@@ -94,7 +101,7 @@ function render(tag, firstName, answers) {
     playback(answers)
   ];
 
-  band.body.forEach(function (item) {
+  band.body.concat(NEXT).forEach(function (item) {
     if (item.btn) { parts.push(button(item.btn[0], item.btn[1])); return; }
     if (item.sig) { parts.push(signature()); return; }
     parts.push(para(item.p));
@@ -110,7 +117,7 @@ function render(tag, firstName, answers) {
 
   var text = 'Hi ' + (firstName || 'there') + ',\n\nHere\u2019s what your answers say.\n\n' +
     answers.map(function (a) { return a.label + '\n' + a.text; }).join('\n\n') +
-    '\n\n' + band.body.map(function (item) {
+    '\n\n' + band.body.concat(NEXT).map(function (item) {
       if (item.btn) return item.btn[0] + ': ' + item.btn[1];
       if (item.sig) return 'Jaimie';
       return item.p.replace(/<[^>]+>/g, '');

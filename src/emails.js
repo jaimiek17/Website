@@ -25,7 +25,7 @@ var BANDS = {
       { p: '<strong>Why that matters.</strong> Who you are is also how you decide. It runs in the background, sorting everything coming at you into matters and doesn’t matter, so fast you never notice. When that survives a hard thing, you can still steer. You’re just steering through weather.' },
       { p: 'Most women assume any big change is a transformation. A lot of the time it isn’t, and finding that out is a relief, because a plan actually works on an adjustment. It does nothing for the other thing.' },
       { p: '<strong>What I’d do with this.</strong> Pick the one area that’s loudest right now and make a plan for that one only. Not all of it. Your capacity is lower than usual and spreading it thin is what makes an adjustment feel like a collapse.' },
-      { p: 'If you want the structured version of that, You Left Yourself Out is a $27 workbook that walks seven areas of your actual life one at a time and hands you a one-page map of which three or four are actually off. It’s built for exactly what you’re in, a structure problem, not a self problem. It’s the only thing I’ll point you at today.' },
+      { p: 'If you want the structured version of that, You Left Yourself Out is a $27 workbook that walks seven areas of your actual life one at a time and hands you a one-page map of which three or four are actually off. It’s built for exactly what you’re in, a structure problem, not a self problem.' },
       { btn: ['See the workbook', WORKBOOK] },
       { p: '<strong>One thing to watch.</strong> If in a few months you can no longer answer question one, come back and answer these again. Adjustments sometimes turn into the other thing, and it’s worth knowing when it happens.' },
       { sig: true },
@@ -69,7 +69,7 @@ var BANDS = {
       { p: 'That’s the whole answer. Read it twice if you want, then leave it alone for a few days.' },
       { sig: true },
       { p: 'Hit reply and tell me what your something was. I read every one.' },
-      { p: 'One more thing, and I’m aware of the irony after what I just said about people selling you a version of yourself. The deck is free. 44 cards and a guide, one honest question at a time. It doesn’t tell you anything. It just keeps asking until you answer, and that’s about the only thing that’s any use right now.' },
+      { p: 'One more thing, and I’m aware of the irony after what I just said about people selling you a version of yourself. The deck is free. 44 cards and a guide, one honest question at a time. It doesn’t tell you anything. It just keeps asking until you answer.' },
       { btn: ['Get the deck', DECK] }
     ]
   }

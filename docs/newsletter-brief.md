@@ -157,7 +157,7 @@ Most issues should sell nothing. Say so if I ask for a pitch too early.
 - **The Narrative Loom**, free. 44 card oracle deck and a 28 page guide.
 - **Where you are**, free. Eight questions that sort her into adjusting,
   somewhere in between, or in a transition.
-- **You Left Yourself Out**, $27. A workbook covering seven areas of her life.
+- **You Left Yourself Out**, $22. A workbook covering seven areas of her life.
 - **The Soul Map**, $65. A personalised document about who she is at her core.
 - **The Transition Intensive Session**, $222. 75 minutes, one to one.
 - **Stripped Back**, a small group programme. **Do not mention or promote this

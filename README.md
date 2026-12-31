@@ -11,7 +11,7 @@ no dependencies. Open any `.html` file in a browser and it works.
 index.html              Home
 about.html              Jaimie's story and how she works
 work-with-me.html       All offers in one place, plus FAQ
-you-left-yourself-out.html  Workbook sales page, $27
+you-left-yourself-out.html  Workbook sales page, $22
 soul-map.html           Main sales page, $65
 pre-work-intensive.html 90 minute 1:1
 narrative-loom.html     44 card oracle deck
